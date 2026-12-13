@@ -33,7 +33,7 @@ export const getAllCategories = async (req, res, next) => {
   }
 };
 
-// GET /api/categories/:id  — selalu menyertakan daftar trip-nya
+// GET /api/categories/:id  - selalu menyertakan daftar trip-nya
 export const getCategoryById = async (req, res, next) => {
   try {
     const category = await prisma.category.findUnique({
@@ -71,7 +71,7 @@ export const updateCategory = async (req, res, next) => {
   }
 };
 
-// DELETE /api/categories/:id  — ditolak jika masih ada trip di kategori ini
+// DELETE /api/categories/:id  - ditolak jika masih ada trip di kategori ini
 export const deleteCategory = async (req, res, next) => {
   try {
     const id = req.validatedId;

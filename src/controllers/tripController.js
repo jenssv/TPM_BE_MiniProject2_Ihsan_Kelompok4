@@ -112,7 +112,7 @@ export const updateTrip = async (req, res, next) => {
   }
 };
 
-// POST /api/trips/:id/deposits  — menambah tabungan
+// POST /api/trips/:id/deposits  - menambah tabungan
 export const addDeposit = async (req, res, next) => {
   try {
     const id = req.validatedId;

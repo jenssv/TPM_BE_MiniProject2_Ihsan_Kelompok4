@@ -8,7 +8,7 @@ import { sendSuccess } from '../utils/response.js';
 
 const router = Router();
 
-// GET /api — info singkat & daftar resource
+// GET /api - info singkat & daftar resource
 router.get('/', (req, res) =>
   sendSuccess(res, {
     message: 'TabunganTrip REST API berjalan.',

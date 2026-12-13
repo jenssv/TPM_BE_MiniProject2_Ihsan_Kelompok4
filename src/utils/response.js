@@ -28,8 +28,6 @@ export const sendError = (res, { status = HTTP_STATUS.INTERNAL_SERVER_ERROR, mes
     ...(errors && Object.keys(errors).length > 0 ? { errors } : {}),
   });
 
-// Error dengan status HTTP. Dilempar dari controller/validator,
-// lalu ditangkap oleh middleware errorHandler.
 export class AppError extends Error {
   constructor(status, message, errors) {
     super(message);
